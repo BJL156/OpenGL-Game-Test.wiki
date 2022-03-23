@@ -1,5 +1,5 @@
 # Window
-The `Window` class is used for many functions/methods.
+The `Window` class is an object that stores the actual window and methods for the window. Which those can be seen in the "Extra Methods" section.
 
 ## Extra Methods
 `bool WindowShouldClose()` - Returns if the game window should be open or not.
