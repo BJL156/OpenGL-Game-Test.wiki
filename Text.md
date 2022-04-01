@@ -3,7 +3,7 @@ The `Text` class stores positions, scaling and color when drawing geometry that 
 
 ## Create and Drawing Text
 ##### Step one
-The first step is to create a 'Text' object using the constructor looks something like this: `Text(glm::vec2 position, std::string fontPath, Window window) : x(position.x), y(position.y)` note that `glm` is already included therefore for that reason it is unnecessary to include the header files for it. Here is an example of what this might look like:
+The first step is to create a 'Text' object using the constructor looks something like this: `Text(glm::vec2 position, std::string fontPath, Window window)` note that `glm` is already included therefore for that reason it is unnecessary to include the header files for it. Here is an example of what this might look like:
 ```
 Text text(glm::vec2(10.0f, 10.0f), "res/fonts/Orbitron/Orbitron-VariableFont_wght.ttf", window);
 ```
